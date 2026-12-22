@@ -85,6 +85,7 @@ This is a detection indicator based on the project's defined rule, not proof of 
 | security_alerts.csv | Detected suspicious login alerts |
 | login_attempts_graph.png | Login attempts visualization |
 | ip_failure_graph.png | IP-based failure visualization |
+| possible_compromises.csv | Records of successful logins preceded by multiple failed login attempts, flagged as possible compromise indicators. |
 | README.md | Project documentation |
 
 ## How to Run
