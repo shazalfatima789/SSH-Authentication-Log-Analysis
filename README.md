@@ -57,6 +57,7 @@ All three validation tests passed.
 The analysis of the synthetic dataset produced the following results:
 
 | Metric | Result |
+| --- | --- |
 | Total log records | 1,000 |
 | Failed login attempts | 535 |
 | Successful login attempts | 465 |
@@ -78,8 +79,9 @@ This is a detection indicator based on the project's defined rule, not proof of 
 ## Repository Files
 
 | File | Description |
+| --- | --- |
 | SSH_Authentication_Log_Analysis.ipynb | Main Python analysis notebook |
-| sample_auth_log.log | Synthetic SSH authentication log |
+| auth.log | Synthetic SSH authentication log |
 | failed_login_records.csv | Extracted failed login records |
 | ip_failure_summary.csv | Failed login counts by IP |
 | security_alerts.csv | Detected suspicious login alerts |
